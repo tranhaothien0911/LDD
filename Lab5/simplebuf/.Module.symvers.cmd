@@ -1,0 +1,1 @@
+cmd_/home/asus/ThucHanh/Lab5/simplebuf/Module.symvers := sed 's/\.ko$$/\.o/' /home/asus/ThucHanh/Lab5/simplebuf/modules.order | scripts/mod/modpost    -o /home/asus/ThucHanh/Lab5/simplebuf/Module.symvers -e -i Module.symvers   -n -T -
